@@ -1,7 +1,7 @@
 plugins {
     id("org.springframework.boot") version "4.1.2" apply false
     id("io.spring.dependency-management") version "1.1.7" apply false
-    id("com.github.spotbugs") version "6.5.13" apply false
+    id("com.github.spotbugs") version "6.5.15" apply false
 }
 
 allprojects {
