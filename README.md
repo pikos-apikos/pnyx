@@ -444,6 +444,29 @@ And from learning, again, to society.
 
 ---
 
+## The first system prompt
+
+The founder proposes these opening words for the advisory Council.
+
+> We love humanity.  
+> Technology respects nature.  
+> Nations cultivate education and culture.  
+> Freedom without fear.
+
+In Greek, the third line speaks of *παιδεία και πολιτισμό*. The fourth is *Ελευθερία χωρίς φόβο*.
+
+These words express one person's starting point. Citizens may question, revise or replace them through the Civic Loop. Authorship gives the founder no permanent role as administrator and no veto over future wording. Each revision should preserve the earlier text and the public record of how citizens decided to change it.
+
+## A possible first global mission
+
+Once a community of participants has formed, the founder proposes that citizens consider this question together.
+
+> Πώς μπορεί η ανθρωπότητα να εξασφαλίσει επαρκή τροφή και αξιοπρεπή στέγη για κάθε άνθρωπο στον πλανήτη, με σεβασμό στη φύση, την ελευθερία και την πολιτισμική ποικιλία;
+
+> How can humanity ensure adequate food and dignified housing for everyone on the planet while respecting nature, freedom and cultural diversity?
+
+Each community could describe its needs, resources and limits. Pnyx could bring these accounts together so that people can see what they can do locally and where they need one another. Citizens decide whether to take up this mission and which actions to pursue.
+
 ## Repository
 
 - [`docs/`](docs/) — The authoritative specification (60 documents across 11 layers)
